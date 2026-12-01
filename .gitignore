@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Build & Distribution
+dist/
+build/
+out/
+.cache/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+.env.production.local
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+.DS_Store
+*.code-workspace
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+*.log
+build-output.txt
+
+# Temporary & Generated Files
+extracted-content/
+*.tmp
+.turbo/
+tsconfig.tsbuildinfo
+
+# OS Files
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Local Development
+.env.development.local

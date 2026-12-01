@@ -1,0 +1,2955 @@
+/* ========================================
+   SUSA CASE STUDY - PREMIUM EDITORIAL DESIGN
+   ======================================== */
+
+:root {
+  /* SUSA Brand Colors */
+  --susa-green-dark: #1a3a2a;
+  --susa-green-medium: #2d5f47;
+  --susa-green-light: #4a9d6f;
+  --susa-orange: #e8793a;
+  --susa-cream: #f5f1e8;
+  --susa-gold: #c89a60;
+  
+  /* Text Colors */
+  --susa-text-dark: #1f2937;
+  --susa-text-light: #6b7280;
+  --susa-text-lighter: #9ca3af;
+  
+  /* Neutrals */
+  --susa-border: #e5e7eb;
+  --susa-bg-light: #f9fafb;
+  --susa-shadow: rgba(26, 58, 42, 0.08);
+  
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  
+  /* Spacing Scale */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
+  --spacing-4xl: 6rem;
+}
+
+/* ========================================
+   HEADER STYLES - SUSA PAGE OVERRIDE
+   ======================================== */
+
+.susa-nav-wrapper nav {
+  background: white !important;
+  background-color: white !important;
+  opacity: 1;
+}
+
+.susa-nav-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  width: 100%;
+}
+
+.susa-nav-wrapper nav {
+  background-color: #ffffff !important;
+}
+
+.susa-nav-wrapper nav div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Navigation link text color override for SUSA page */
+.susa-nav-wrapper a {
+  color: #000000 !important;
+}
+
+.susa-nav-wrapper a:hover {
+  color: #e8793a !important;
+}
+
+/* ========================================
+   GLOBAL STYLES
+   ======================================== */
+
+.susa-case-study {
+  font-family: var(--font-body);
+  color: var(--susa-text-dark);
+  background: white;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+.susa-case-study > *:not(.susa-nav-wrapper) {
+  margin-top: 0;
+}
+
+.susa-case-study h1,
+.susa-case-study h2,
+.susa-case-study h3,
+.susa-case-study h4 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--susa-text-dark);
+  margin: 0;
+}
+
+.susa-case-study p {
+  margin: 0 0 var(--spacing-md) 0;
+  color: var(--susa-text-dark);
+}
+
+.susa-case-study ul,
+.susa-case-study ol {
+  margin: 0;
+  padding: 0;
+}
+
+/* ========================================
+   CONTAINER
+   ======================================== */
+
+.susa-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+/* ========================================
+   HERO SECTION
+   ======================================== */
+
+.susa-back-link-hero {
+  position: absolute;
+  top: var(--spacing-lg);
+  left: var(--spacing-lg);
+  display: inline-block;
+  color: var(--susa-cream);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: 6px;
+  z-index: 10;
+}
+
+.susa-back-link-hero:hover {
+  color: var(--susa-orange);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.susa-hero {
+  background: linear-gradient(to right, rgba(250, 248, 243, 0.95) 0%, rgba(250, 248, 243, 0.85) 25%, rgba(255, 255, 255, 0) 60%), url('/images/case-studies/susa/susa hero banner update.png');
+  background-size: cover;
+  background-position: right center;
+  background-attachment: fixed;
+  padding: var(--spacing-4xl) var(--spacing-lg);
+  padding-left: calc(var(--spacing-lg) + 7vw);
+  display: flex;
+  align-items: center;
+  position: relative;
+  animation: fadeInDown 0.8s ease-out;
+  min-height: 640px;
+}
+
+.susa-hero-left {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  animation: fadeInLeft 0.8s ease-out 0.1s both;
+  max-width: 550px;
+  position: relative;
+  z-index: 5;
+}
+
+.susa-hero-label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--susa-green-light);
+  font-weight: 700;
+  display: block;
+}
+
+.susa-hero-title {
+  font-size: clamp(2.5rem, 6vw, 3.75rem);
+  font-weight: 700;
+  color: var(--susa-green-dark);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.susa-hero-description {
+  font-size: 1.1rem;
+  color: var(--susa-text-dark);
+  line-height: 1.7;
+  max-width: 500px;
+  margin: 0;
+  font-weight: 400;
+}
+
+.susa-hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-sm);
+}
+
+.susa-tag {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--susa-orange);
+  background: rgba(232, 121, 58, 0.1);
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid rgba(232, 121, 58, 0.3);
+  transition: all 0.3s ease;
+}
+
+.susa-tag:hover {
+  background: rgba(232, 121, 58, 0.2);
+  border-color: var(--susa-orange);
+}
+
+@media (max-width: 1024px) {
+  .susa-hero {
+    background-attachment: scroll;
+    padding-left: calc(var(--spacing-lg) + 5vw);
+    min-height: auto;
+    padding: var(--spacing-3xl) var(--spacing-lg);
+    padding-left: calc(var(--spacing-lg) + 5vw);
+  }
+
+  .susa-hero-title {
+    font-size: clamp(2rem, 5vw, 3rem);
+  }
+
+  .susa-hero-description {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .susa-hero {
+    background-attachment: scroll;
+    padding: var(--spacing-2xl) var(--spacing-md);
+    padding-left: calc(var(--spacing-md) + 4vw);
+    min-height: auto;
+  }
+
+  .susa-back-link-hero {
+    top: var(--spacing-md);
+    left: var(--spacing-md);
+    font-size: 0.85rem;
+    padding: var(--spacing-xs) var(--spacing-sm);
+  }
+
+  .susa-hero-title {
+    font-size: 1.75rem;
+  }
+
+  .susa-hero-label {
+    font-size: 0.8rem;
+  }
+
+  .susa-hero-description {
+    font-size: 0.95rem;
+  }
+
+  .susa-tag {
+    font-size: 0.8rem;
+    padding: 4px 10px;
+  }
+
+  .susa-hero-left {
+    max-width: 100%;
+  }
+}
+
+/* ========================================
+   SECTION STYLES
+   ======================================== */
+
+.susa-section {
+  padding: var(--spacing-4xl) var(--spacing-lg) var(--spacing-3xl);
+}
+
+.susa-section-title {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  margin-bottom: var(--spacing-2xl);
+  letter-spacing: -0.01em;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.susa-section-description {
+  font-size: 1.1rem;
+  color: var(--susa-text-light);
+  max-width: 600px;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.susa-business-overview,
+.susa-research,
+.susa-market-analysis {
+  background: white;
+}
+
+.susa-business-overview {
+  padding-top: calc(var(--spacing-4xl) * 0.5) !important;
+  padding-bottom: calc(var(--spacing-3xl) * 0.5) !important;
+}
+
+.susa-research {
+  background: var(--susa-bg-light);
+  border-top: 1px solid var(--susa-border);
+  border-bottom: 1px solid var(--susa-border);
+  padding: var(--spacing-2xl) var(--spacing-lg) var(--spacing-xl) !important;
+}
+
+.susa-market-analysis {
+  background: white;
+  padding: var(--spacing-2xl) var(--spacing-lg) var(--spacing-xl) !important;
+}
+
+.susa-product-strategy {
+  background: var(--susa-bg-light);
+  padding: var(--spacing-2xl) var(--spacing-lg) var(--spacing-xl) !important;
+}
+
+.susa-journey {
+  background: white;
+  padding: var(--spacing-2xl) var(--spacing-lg) var(--spacing-3xl) !important;
+}
+
+.susa-mvp-scope {
+  background: var(--susa-bg-light);
+  padding-top: calc(var(--spacing-4xl) * 0.6);
+}
+
+.susa-wireframes {
+  background: white;
+  padding-top: calc(var(--spacing-4xl) * 0.5);
+  padding-bottom: calc(var(--spacing-3xl) * 0.5);
+}
+
+.susa-metrics {
+  background: var(--susa-bg-light);
+}
+
+.susa-risks {
+  background: white;
+}
+
+.susa-financial-impact {
+  background: linear-gradient(to bottom, rgba(45, 95, 71, 0.03) 0%, transparent 100%);
+  padding-top: calc(var(--spacing-4xl) * 0.5);
+  padding-bottom: calc(var(--spacing-3xl) * 0.5);
+}
+
+.susa-strategic-vision {
+  background: var(--susa-bg-light);
+  padding-top: calc(var(--spacing-4xl) * 0.5);
+  padding-bottom: calc(var(--spacing-3xl) * 0.5);
+}
+
+.susa-deliverables {
+  background: white;
+  border-top: 1px solid var(--susa-border);
+}
+
+/* ========================================
+   OVERVIEW SECTION (Business Overview)
+   ======================================== */
+
+.susa-overview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-2xl);
+  margin: var(--spacing-xl) 0 var(--spacing-lg) 0;
+  animation: fadeInUp 0.6s ease-out 0.1s both;
+}
+
+.susa-overview-card {
+  border: none;
+  border-radius: 20px;
+  padding: var(--spacing-xl) var(--spacing-xl);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 350px;
+}
+
+.susa-overview-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.susa-overview-card.susa-problem {
+  background: linear-gradient(135deg, #fce4d6 0%, #f8d7c5 100%);
+}
+
+.susa-overview-card.susa-opportunity {
+  background: linear-gradient(135deg, #e8f3ed 0%, #d8ebe2 100%);
+}
+
+.susa-overview-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: var(--spacing-lg);
+}
+
+.susa-overview-icon {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.susa-overview-card.susa-problem .susa-overview-icon {
+  color: var(--susa-orange);
+}
+
+.susa-overview-card.susa-opportunity .susa-overview-icon {
+  color: var(--susa-green-light);
+}
+
+.susa-overview-icon svg {
+  width: 100%;
+  height: 100%;
+  stroke-width: 2.5;
+}
+
+.susa-overview-heading {
+  font-size: 1.3rem;
+  margin-bottom: 0;
+  color: var(--susa-text-dark);
+  font-weight: 700;
+}
+
+.susa-overview-card p {
+  font-size: 0.95rem;
+  color: var(--susa-text-dark);
+  margin-bottom: var(--spacing-lg);
+  margin-top: 0;
+  line-height: 1.6;
+  margin-left: 46px;
+}
+
+.susa-overview-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-grow: 1;
+  margin-left: 46px;
+}
+
+.susa-overview-list li {
+  padding-left: 0;
+  margin-bottom: var(--spacing-sm);
+  position: relative;
+  color: var(--susa-text-dark);
+  line-height: 1.6;
+  font-size: 0.95rem;
+  margin-left: 10px;
+}
+
+.susa-overview-card.susa-problem .susa-overview-list li::before {
+  content: '•';
+  position: absolute;
+  left: -10px;
+  color: var(--susa-orange);
+  font-weight: 700;
+}
+
+.susa-overview-card.susa-opportunity .susa-overview-list li::before {
+  content: '•';
+  position: absolute;
+  left: -10px;
+  color: var(--susa-green-light);
+  font-weight: 700;
+}
+
+.susa-overview-decoration {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  width: 60px;
+  height: 60px;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.susa-overview-card.susa-problem .susa-overview-decoration {
+  background: radial-gradient(circle at 30% 30%, var(--susa-orange) 0%, transparent 70%);
+  border-radius: 50% 0% 50% 0%;
+}
+
+.susa-overview-card.susa-opportunity .susa-overview-decoration {
+  background: radial-gradient(circle at 30% 30%, var(--susa-green-light) 0%, transparent 70%);
+  border-radius: 50% 0% 50% 0%;
+}
+
+@media (max-width: 768px) {
+  .susa-overview-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .susa-overview-card {
+    min-height: auto;
+  }
+}
+
+/* ========================================
+   RESEARCH SECTION
+   ======================================== */
+
+.susa-subsection {
+  margin-bottom: var(--spacing-3xl);
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.susa-subsection-title {
+  font-size: 1.5rem;
+  margin-bottom: var(--spacing-xl);
+  color: var(--susa-text-dark);
+}
+
+.susa-business-overview .susa-subsection-title::after,
+.susa-research .susa-subsection:nth-child(2) .susa-subsection-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--susa-orange);
+  margin-top: 10px;
+  border-radius: 2px;
+}
+
+.susa-research-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+  margin: var(--spacing-xl) 0;
+}
+
+.susa-research-item {
+  background: white;
+  border: 1px solid var(--susa-border);
+  border-radius: 12px;
+  padding: var(--spacing-lg);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-height: auto;
+  justify-content: flex-start;
+}
+
+.susa-research-item:hover {
+  border-color: var(--susa-green-light);
+  box-shadow: 0 4px 12px rgba(74, 157, 111, 0.15);
+  transform: translateY(-2px);
+}
+
+.susa-research-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: var(--spacing-md);
+  color: var(--susa-green-light);
+  flex-shrink: 0;
+}
+
+.susa-research-icon svg {
+  width: 100%;
+  height: 100%;
+  stroke-width: 2;
+}
+
+.susa-research-label {
+  font-size: 1rem;
+  color: var(--susa-text-dark);
+  font-weight: 700;
+  margin-bottom: var(--spacing-md);
+  line-height: 1.4;
+}
+
+.susa-research-finding {
+  font-size: 0.9rem;
+  color: var(--susa-text-light);
+  line-height: 1.6;
+  display: block;
+}
+
+@media (max-width: 1024px) {
+  .susa-research-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+
+  .susa-research-item {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .susa-research-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .susa-research-item {
+    min-height: auto;
+  }
+
+  .susa-research-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .susa-research-label {
+    font-size: 0.95rem;
+  }
+
+  .susa-research-finding {
+    font-size: 0.85rem;
+  }
+}
+
+/* Competitor Table */
+
+.susa-competitors-table {
+  display: grid;
+  gap: 0;
+  margin: var(--spacing-lg) 0 var(--spacing-xl) 0;
+  border: 1px solid var(--susa-border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+}
+
+.susa-competitor-row {
+  display: grid;
+  grid-template-columns: 1.2fr 1.3fr 1.5fr 1.5fr;
+  gap: 0;
+  border-bottom: 1px solid #f0f0f0;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.susa-competitor-row:last-child {
+  border-bottom: none;
+}
+
+.susa-competitor-header {
+  background: linear-gradient(to right, var(--susa-green-dark), var(--susa-green-medium));
+  color: white;
+  font-weight: 700;
+}
+
+.susa-competitor-header .susa-competitor-cell {
+  color: white;
+}
+
+.susa-competitor-cell {
+  padding: 12px 14px;
+  color: var(--susa-text-dark);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+}
+
+.susa-competitor-name {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.susa-leaf-icon {
+  width: 18px;
+  height: 18px;
+  color: var(--susa-green-light);
+  flex-shrink: 0;
+}
+
+.susa-susa-row {
+  background: rgba(74, 157, 111, 0.12);
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.susa-susa-row .susa-competitor-cell {
+  color: var(--susa-green-dark);
+  font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+  .susa-competitor-row {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-sm);
+  }
+
+  .susa-competitor-cell::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: var(--susa-text-light);
+    margin-bottom: var(--spacing-xs);
+    display: block;
+  }
+}
+
+/* Customer Personas */
+
+.susa-personas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+  margin: var(--spacing-xl) 0;
+}
+
+.susa-personas-grid .susa-persona-card:nth-child(4),
+.susa-personas-grid .susa-persona-card:nth-child(5) {
+  grid-column: auto / span 1;
+}
+
+@media (min-width: 1024px) {
+  .susa-personas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .susa-personas-grid .susa-persona-card:nth-child(4) {
+    grid-column: 1 / 2;
+    margin-left: 0;
+    margin-right: auto;
+  }
+  
+  .susa-personas-grid .susa-persona-card:nth-child(5) {
+    grid-column: 2 / 3;
+    margin-left: 0;
+  }
+}
+
+.susa-persona-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: var(--spacing-lg);
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.6s ease-out;
+  display: flex;
+  flex-direction: column;
+}
+
+.susa-persona-card:hover {
+  border-color: var(--susa-green-light);
+  box-shadow: 0 4px 12px rgba(74, 157, 111, 0.12);
+  transform: translateY(-2px);
+}
+
+.susa-persona-header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.susa-persona-icon {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  flex-shrink: 0;
+  color: var(--susa-green-light);
+  margin-top: 2px;
+}
+
+.susa-persona-icon svg {
+  width: 100%;
+  height: 100%;
+  stroke-width: 2;
+}
+
+.susa-persona-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex-grow: 1;
+}
+
+.susa-persona-name {
+  font-size: 1rem;
+  color: var(--susa-text-dark);
+  margin: 0;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  line-height: 1.2;
+}
+
+.susa-persona-subtitle {
+  font-size: 0.75rem;
+  color: #409F70 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.susa-persona-detail {
+  font-size: 0.9rem;
+  color: var(--susa-text-dark);
+  margin-bottom: var(--spacing-md);
+  line-height: 1.6;
+}
+
+.susa-persona-solution {
+  background: rgba(74, 157, 111, 0.12);
+  padding: var(--spacing-md);
+  border-radius: 0 0 6px 6px;
+  margin-top: auto;
+  margin-left: calc(-1 * var(--spacing-lg));
+  margin-right: calc(-1 * var(--spacing-lg));
+  margin-bottom: calc(-1 * var(--spacing-lg));
+  padding-left: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  font-size: 0.9rem;
+  color: var(--susa-text-dark);
+  line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .susa-personas-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+}
+
+@media (max-width: 768px) {
+  .susa-personas-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .susa-personas-grid .susa-persona-card:nth-child(4),
+  .susa-personas-grid .susa-persona-card:nth-child(5) {
+    grid-column: auto;
+  }
+
+  .susa-persona-name {
+    font-size: 0.95rem;
+  }
+
+  .susa-persona-detail {
+    font-size: 0.85rem;
+  }
+}
+
+/* ========================================
+   MARKET ANALYSIS SECTION
+   ======================================== */
+
+.susa-market-funnel {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-xl);
+  margin: var(--spacing-xl) 0;
+  animation: fadeInUp 0.6s ease-out 0.1s both;
+}
+
+.susa-market-card {
+  background: white;
+  border: 2px solid var(--susa-border);
+  border-radius: 12px;
+  padding: var(--spacing-xl);
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.susa-market-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--susa-border);
+}
+
+.susa-market-card.susa-market-tam::before {
+  background: var(--susa-orange);
+}
+
+.susa-market-card.susa-market-sam::before {
+  background: var(--susa-green-light);
+}
+
+.susa-market-card.susa-market-som::before {
+  background: var(--susa-green-dark);
+}
+
+.susa-market-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(74, 157, 111, 0.15);
+  border-color: var(--susa-green-light);
+}
+
+.susa-market-tier {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--susa-text-light);
+  font-weight: 700;
+  margin-bottom: var(--spacing-xs);
+}
+
+.susa-market-title {
+  font-size: 1.1rem;
+  color: var(--susa-text-dark);
+  margin-bottom: var(--spacing-md);
+}
+
+.susa-market-customers {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--susa-green-light);
+  margin-bottom: var(--spacing-xs);
+}
+
+.susa-market-label {
+  font-size: 0.85rem;
+  color: var(--susa-text-light);
+  margin-bottom: var(--spacing-md);
+}
+
+.susa-market-calculation {
+  font-size: 0.9rem;
+  color: var(--susa-text-dark);
+  font-weight: 600;
+  margin-bottom: var(--spacing-md);
+  background: var(--susa-bg-light);
+  padding: var(--spacing-md);
+  border-radius: 6px;
+}
+
+.susa-market-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--susa-orange);
+  margin-bottom: var(--spacing-md);
+}
+
+.susa-market-description {
+  font-size: 0.85rem;
+  color: var(--susa-text-light);
+  line-height: 1.5;
+}
+
+.susa-market-assumption {
+  font-size: 0.9rem;
+  color: var(--susa-text-light);
+  background: rgba(232, 121, 58, 0.08);
+  padding: var(--spacing-lg);
+  border-left: 3px solid var(--susa-orange);
+  border-radius: 6px;
+  margin-top: var(--spacing-xl);
+}
+
+/* Revenue Impact */
+
+.susa-revenue-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-xl);
+  margin: var(--spacing-xl) 0;
+}
+
+.susa-revenue-item {
+  background: white;
+  border: 1px solid var(--susa-border);
+  border-radius: 10px;
+  padding: var(--spacing-xl);
+  transition: all 0.3s ease;
+}
+
+.susa-revenue-item:hover {
+  border-color: var(--susa-green-light);
+  box-shadow: 0 4px 12px var(--susa-shadow);
+}
+
+.susa-revenue-item h4 {
+  font-size: 1.1rem;
+  margin-bottom: var(--spacing-lg);
+  color: var(--susa-text-dark);
+}
+
+.susa-revenue-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--susa-green-light);
+  margin-bottom: var(--spacing-md);
+  display: block;
+}
+
+.susa-revenue-label {
+  font-size: 0.9rem;
+  color: var(--susa-text-light);
+  line-height: 1.5;
+}
+
+.susa-revenue-warning {
+  border-left: 4px solid var(--susa-orange);
+}
+
+.susa-revenue-warning h4 {
+  color: var(--susa-orange);
+}
+
+.susa-revenue-warning .susa-revenue-value {
+  color: var(--susa-orange);
+}
+
+.susa-revenue-warning-text {
+  font-size: 0.9rem;
+  color: var(--susa-text-light);
+  margin-bottom: var(--spacing-lg);
+}
+
+.susa-revenue-scenarios {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.susa-scenario {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(232, 121, 58, 0.08);
+  padding: var(--spacing-md);
+  border-radius: 6px;
+}
+
+.susa-scenario-label {
+  font-weight: 600;
+  color: var(--susa-text-dark);
+}
+
+.susa-scenario-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--susa-orange);
+}
+
+@media (max-width: 768px) {
+  .susa-market-funnel {
+    grid-template-columns: 1fr;
+  }
+
+  .susa-revenue-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================================
+   PRODUCT STRATEGY SECTION
+   ======================================== */
+
+/* Hypothesis Validation Table */
+
+.susa-hypothesis-table-wrapper {
+  margin: var(--spacing-xl) 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px var(--susa-shadow);
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.susa-hypothesis-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.susa-hypothesis-table-header {
+  background: #EAF5EE;
+  border-bottom: 2px solid var(--susa-border);
+}
+
+.susa-hypothesis-table-header th {
+  padding: 14px 12px;
+  text-align: left;
+  font-weight: 700;
+  color: var(--susa-text-dark);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-right: 1px solid #d8ebe2;
+}
+
+.susa-hypothesis-table-header th:last-child {
+  border-right: none;
+}
+
+.susa-hypothesis-table-row {
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.2s ease;
+}
+
+.susa-hypothesis-table-row:hover {
+  background: rgba(74, 157, 111, 0.04);
+}
+
+.susa-hypothesis-table-row:last-child {
+  border-bottom: none;
+}
+
+.susa-hypothesis-table td {
+  padding: 12px;
+  color: var(--susa-text-dark);
+  border-right: 1px solid #f5f5f5;
+}
+
+.susa-hypothesis-table td:last-child {
+  border-right: none;
+}
+
+.susa-hypothesis-col-num {
+  width: 50px;
+  text-align: center;
+  font-weight: 700;
+  color: inherit;
+}
+
+.susa-hypothesis-table-header .susa-hypothesis-col-num {
+  color: var(--susa-text-dark);
+}
+
+.hypothesis-row-number {
+  color: #2E7D32 !important;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.susa-hypothesis-col-hypothesis {
+  min-width: 280px;
+  font-weight: 600;
+  color: var(--susa-text-dark);
+}
+
+.susa-hypothesis-col-impact,
+.susa-hypothesis-col-confidence {
+  width: 100px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Badge Styling */
+
+.susa-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.susa-badge-high {
+  background-color: #E6F4EA;
+  color: #2E7D32;
+}
+
+.susa-badge-medium {
+  background-color: #FFF4D6;
+  color: #8A5A00;
+}
+
+.susa-hypothesis-col-method {
+  min-width: 300px;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--susa-text-light);
+}
+
+@media (max-width: 1024px) {
+  .susa-hypothesis-table {
+    font-size: 0.85rem;
+  }
+
+  .susa-hypothesis-col-hypothesis {
+    min-width: 200px;
+  }
+
+  .susa-hypothesis-col-method {
+    min-width: 220px;
+  }
+
+  .susa-hypothesis-table td,
+  .susa-hypothesis-table th {
+    padding: 10px 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .susa-hypothesis-table-wrapper {
+    overflow-x: auto;
+  }
+
+  .susa-hypothesis-table {
+    font-size: 0.8rem;
+    min-width: 900px;
+  }
+
+  .susa-hypothesis-col-hypothesis {
+    min-width: 180px;
+  }
+
+  .susa-hypothesis-col-method {
+    min-width: 200px;
+  }
+
+  .susa-hypothesis-table td,
+  .susa-hypothesis-table th {
+    padding: 8px 6px;
+  }
+
+  .susa-hypothesis-col-impact,
+  .susa-hypothesis-col-confidence {
+    width: 80px;
+  }
+}
+
+/* Features List (RICE) */
+
+/* MVP Features (RICE) - Version C Design */
+
+.susa-mvp-features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+  margin: var(--spacing-xl) 0;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.susa-mvp-card {
+  display: grid;
+  grid-template-columns: 60px 1fr 80px;
+  gap: var(--spacing-lg);
+  align-items: flex-start;
+  background: white;
+  border: 1px solid var(--susa-border);
+  border-radius: 12px;
+  padding: var(--spacing-lg) var(--spacing-lg) var(--spacing-sm) var(--spacing-lg);
+  transition: all 0.3s ease;
+}
+
+.susa-mvp-card:hover {
+  box-shadow: 0 4px 12px var(--susa-shadow);
+  transform: translateY(-2px);
+  background: #FAF8F3;
+  border-color: var(--susa-orange);
+  border-width: 2px;
+}
+
+.susa-mvp-rank-badge {
+  width: 50px;
+  height: 50px;
+  min-width: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #E6F4EA;
+  color: #2E7D32;
+  font-size: 1.5rem;
+  font-weight: 700;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.susa-mvp-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  min-width: 0;
+}
+
+.susa-mvp-title {
+  font-size: 0.95rem;
+  color: #1a1a1a;
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.susa-mvp-description {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.susa-mvp-rice-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  background: #E6F4EA;
+  color: #2E7D32;
+  padding: 8px 10px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  min-width: fit-content;
+}
+
+.susa-mvp-rice-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #2E7D32;
+  line-height: 1;
+}
+
+.susa-mvp-rice-label {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #2E7D32;
+  font-weight: 700;
+  line-height: 1;
+}
+
+@media (max-width: 1024px) {
+  .susa-mvp-features-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+}
+
+@media (max-width: 768px) {
+  .susa-mvp-features-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .susa-mvp-card {
+    grid-template-columns: 50px 1fr 70px;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md) var(--spacing-md) var(--spacing-xs) var(--spacing-md);
+  }
+
+  .susa-mvp-rank-badge {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    font-size: 1.3rem;
+  }
+
+  .susa-mvp-title {
+    font-size: 0.9rem;
+  }
+
+  .susa-mvp-description {
+    font-size: 0.8rem;
+  }
+
+  .susa-mvp-rice-value {
+    font-size: 1rem;
+  }
+
+  .susa-mvp-rice-label {
+    font-size: 0.6rem;
+  }
+}
+
+/* ========================================
+   JOURNEY SECTION
+   ======================================== */
+
+/* ========================================
+   JOURNEY SECTION
+   ======================================== */
+
+.susa-journey-table-wrapper {
+  margin: var(--spacing-xl) 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px var(--susa-shadow);
+  background: white;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.susa-journey-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.susa-journey-table-header {
+  background: linear-gradient(135deg, var(--susa-green-light), var(--susa-green-medium));
+  color: white;
+  border-bottom: 2px solid var(--susa-green-dark);
+}
+
+.susa-journey-stage-header {
+  padding: 16px 12px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  vertical-align: middle;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  min-width: 140px;
+}
+
+.susa-journey-stage-header:last-child {
+  border-right: none;
+}
+
+.susa-journey-row-label-col {
+  min-width: 140px;
+  background: var(--susa-bg-light);
+  font-weight: 600;
+  text-align: left;
+}
+
+.susa-journey-stage-number {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 4px;
+}
+
+.susa-journey-stage-name {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: white;
+  line-height: 1.3;
+}
+
+.susa-journey-table-row {
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.2s ease;
+}
+
+.susa-journey-table-row:hover {
+  background: rgba(74, 157, 111, 0.03);
+}
+
+.susa-journey-table-row:last-child {
+  border-bottom: none;
+}
+
+.susa-journey-bucket-row {
+  background: rgba(74, 157, 111, 0.08);
+}
+
+.susa-journey-bucket-row .susa-journey-cell {
+  font-weight: 600;
+  color: var(--susa-green-dark);
+}
+
+.susa-journey-row-label {
+  min-width: 140px;
+  padding: 14px 12px;
+  background: var(--susa-bg-light);
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--susa-text-dark);
+  text-align: left;
+  border-right: 1px solid #f0f0f0;
+  vertical-align: top;
+}
+
+.susa-journey-cell {
+  padding: 14px 12px;
+  color: var(--susa-text-dark);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  border-right: 1px solid #f5f5f5;
+  vertical-align: top;
+  min-width: 140px;
+}
+
+.susa-journey-cell:last-child {
+  border-right: none;
+}
+
+.susa-journey-emotion-row {
+  background: rgba(74, 157, 111, 0.05);
+}
+
+.susa-journey-emotion-cell {
+  text-align: center;
+  vertical-align: middle;
+  font-size: 1.5rem;
+  line-height: 1.8;
+}
+
+.susa-journey-map-image {
+  margin-top: var(--spacing-2xl);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px var(--susa-shadow);
+}
+
+.susa-journey-map-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 1024px) {
+  .susa-journey-table-wrapper {
+    overflow-x: auto;
+  }
+
+  .susa-journey-stage-header,
+  .susa-journey-cell {
+    min-width: 120px;
+    padding: 12px 10px;
+    font-size: 0.85rem;
+  }
+
+  .susa-journey-row-label {
+    min-width: 120px;
+    padding: 12px 10px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .susa-journey-table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .susa-journey-table {
+    min-width: 1000px;
+    font-size: 0.8rem;
+  }
+
+  .susa-journey-stage-header {
+    min-width: 110px;
+    padding: 10px 8px;
+    font-size: 0.8rem;
+  }
+
+  .susa-journey-stage-number {
+    font-size: 0.95rem;
+    margin-bottom: 2px;
+  }
+
+  .susa-journey-stage-name {
+    font-size: 0.75rem;
+  }
+
+  .susa-journey-row-label {
+    min-width: 110px;
+    padding: 10px 8px;
+    font-size: 0.8rem;
+  }
+
+  .susa-journey-cell {
+    min-width: 110px;
+    padding: 10px 8px;
+    font-size: 0.8rem;
+  }
+}
+
+/* ========================================
+   MVP SCOPE SECTION
+   ======================================== */
+
+/* Section Header */
+.susa-scope-header-section {
+  margin-bottom: var(--spacing-2xl);
+}
+
+.susa-scope-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: var(--spacing-md);
+}
+
+.susa-scope-eyebrow-text {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--susa-orange);
+}
+
+.susa-scope-eyebrow-line {
+  display: block;
+  width: 60px;
+  height: 2px;
+  background-color: var(--susa-orange);
+}
+
+.susa-scope-main-title {
+  font-size: clamp(1.75rem, 4.5vw, 3rem);
+  font-weight: 700;
+  color: var(--susa-text-dark);
+  font-family: 'Playfair Display', serif;
+  margin: 0 0 var(--spacing-sm) 0;
+  line-height: 1.2;
+}
+
+.susa-scope-subtitle {
+  font-size: 0.95rem;
+  color: var(--susa-text-light);
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Two-Panel Layout */
+.susa-scope-panels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-xl);
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* Panel Base Styling */
+.susa-scope-panel {
+  border-radius: 16px;
+  padding: var(--spacing-xl);
+}
+
+.susa-scope-panel-in {
+  background-color: #2d5544;
+  color: white;
+}
+
+.susa-scope-panel-out {
+  background-color: #fdf5ed;
+  border: 1px solid #f4d5b8;
+  color: var(--susa-text-dark);
+}
+
+.susa-scope-panel-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  margin: 0 0 var(--spacing-sm) 0;
+  line-height: 1.2;
+}
+
+.susa-scope-panel-in .susa-scope-panel-title {
+  color: white;
+}
+
+.susa-scope-panel-out .susa-scope-panel-title {
+  color: var(--susa-text-dark);
+}
+
+.susa-scope-panel-subtitle {
+  font-size: 0.9rem;
+  margin: 0 0 var(--spacing-md) 0;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.susa-scope-panel-in .susa-scope-panel-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.susa-scope-panel-out .susa-scope-panel-subtitle {
+  color: var(--susa-text-light);
+}
+
+/* Divider Line */
+.susa-scope-divider-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.3) 50%, transparent 100%);
+  margin: var(--spacing-md) 0 var(--spacing-lg) 0;
+}
+
+.susa-scope-panel-out .susa-scope-divider-line {
+  background: linear-gradient(90deg, transparent 0%, rgba(232, 121, 58, 0.3) 50%, transparent 100%);
+}
+
+/* Category Styling */
+.susa-scope-category {
+  margin-bottom: var(--spacing-lg);
+}
+
+.susa-scope-category:last-child {
+  margin-bottom: 0;
+}
+
+/* Pill Label */
+.susa-scope-pill {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: var(--spacing-md);
+  background-color: rgba(74, 157, 111, 0.4);
+  color: white;
+}
+
+.susa-scope-pill-orange {
+  background-color: rgba(232, 121, 58, 0.25);
+  color: var(--susa-orange);
+}
+
+/* Lists */
+.susa-scope-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.susa-scope-list li {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  position: relative;
+  padding-left: 20px;
+}
+
+.susa-scope-list li::before {
+  content: '●';
+  position: absolute;
+  left: 0;
+  color: var(--susa-orange);
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.susa-scope-panel-in .susa-scope-list li {
+  color: white;
+}
+
+.susa-scope-panel-out .susa-scope-list li {
+  color: var(--susa-text-dark);
+}
+
+/* Out of Scope List */
+.susa-scope-list-out li::before {
+  color: var(--susa-orange);
+}
+
+/* Note Section */
+.susa-scope-note-section {
+  margin-top: var(--spacing-lg);
+  padding-top: var(--spacing-md);
+  border-top: 1px solid rgba(232, 121, 58, 0.2);
+}
+
+.susa-scope-note {
+  font-size: 0.85rem;
+  color: var(--susa-text-light);
+  line-height: 1.6;
+  font-style: italic;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .susa-scope-panels {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .susa-scope-panel {
+    padding: var(--spacing-lg);
+  }
+}
+
+@media (max-width: 768px) {
+  .susa-scope-header-section {
+    margin-bottom: var(--spacing-lg);
+  }
+
+  .susa-mvp-scope {
+    padding-top: calc(var(--spacing-4xl) * 0.6 * 0.5);
+  }
+
+  .susa-scope-main-title {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+  }
+
+  .susa-scope-panels {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .susa-scope-panel {
+    padding: var(--spacing-md);
+    border-radius: 12px;
+  }
+
+  .susa-scope-panel-title {
+    font-size: 1.1rem;
+  }
+
+  .susa-scope-panel-subtitle {
+    font-size: 0.85rem;
+  }
+
+  .susa-scope-list li {
+    font-size: 0.85rem;
+    padding-left: 18px;
+  }
+
+  .susa-scope-note {
+    font-size: 0.8rem;
+  }
+}
+
+/* ========================================
+   WIREFRAMES / CAROUSEL SECTION
+   ======================================== */
+
+.susa-carousel {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px var(--susa-shadow);
+  margin: var(--spacing-2xl) 0;
+}
+
+.susa-carousel-main {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: var(--susa-bg-light);
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xl);
+}
+
+.susa-carousel-main img {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-height: 700px;
+  object-fit: contain;
+}
+
+.susa-carousel-info {
+  padding: var(--spacing-xl);
+  background: white;
+  border-top: 1px solid var(--susa-border);
+}
+
+.susa-carousel-title {
+  font-size: 1.1rem;
+  color: var(--susa-text-dark);
+  margin-bottom: var(--spacing-sm);
+}
+
+.susa-carousel-desc {
+  font-size: 0.9rem;
+  color: var(--susa-text-light);
+  margin-bottom: var(--spacing-lg);
+  line-height: 1.6;
+}
+
+.susa-carousel-counter {
+  font-size: 0.85rem;
+  color: var(--susa-text-light);
+  font-weight: 600;
+  text-align: right;
+}
+
+.susa-carousel-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--spacing-lg);
+  padding: var(--spacing-lg) var(--spacing-xl);
+  background: var(--susa-bg-light);
+  border-top: 1px solid var(--susa-border);
+}
+
+.susa-carousel-btn {
+  flex: 1;
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: var(--susa-green-light);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.susa-carousel-btn:hover {
+  background: var(--susa-green-medium);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(74, 157, 111, 0.3);
+}
+
+.susa-carousel-btn:active {
+  transform: translateY(0);
+}
+
+.susa-carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-lg);
+  background: white;
+  flex-wrap: wrap;
+}
+
+.susa-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--susa-border);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.susa-dot:hover {
+  background: var(--susa-text-light);
+}
+
+.susa-dot.active {
+  background: var(--susa-green-light);
+  width: 24px;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  .susa-wireframes {
+    padding-top: calc(var(--spacing-4xl) * 0.5 * 0.5);
+    padding-bottom: calc(var(--spacing-3xl) * 0.5 * 0.5);
+  }
+
+  .susa-carousel-main {
+    min-height: 350px;
+  }
+
+  .susa-carousel-controls {
+    flex-direction: column;
+  }
+
+  .susa-carousel-btn {
+    width: 100%;
+  }
+}
+
+/* ========================================
+   METRICS SECTION
+   ======================================== */
+
+.susa-north-star-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--spacing-xl);
+  align-items: center;
+  background: #e3f2fd;
+  border: 2px solid #90caf9;
+  border-radius: 16px;
+  padding: var(--spacing-xl);
+  margin: var(--spacing-2xl) 0;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.susa-north-star-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.susa-north-star-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--susa-orange);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.susa-north-star-label::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 2px;
+  background-color: var(--susa-orange);
+}
+
+.susa-north-star-name {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0d47a1;
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  line-height: 1.2;
+}
+
+.susa-north-star-def {
+  font-size: 0.95rem;
+  color: #1a237e;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.susa-north-star-why {
+  font-size: 0.9rem;
+  color: #3f51b5;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.susa-north-star-illustration {
+  flex-shrink: 0;
+  width: 150px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.susa-chart {
+  width: 100%;
+  height: 100%;
+}
+
+.susa-supporting-metrics {
+  margin-top: var(--spacing-2xl);
+}
+
+.susa-metrics-subheading {
+  font-size: 1.3rem;
+  margin-bottom: 24px;
+  color: var(--susa-text-dark);
+  font-weight: 700;
+}
+
+.susa-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+}
+
+.susa-metric-card {
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px 22px;
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.6s ease-out;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.susa-metric-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+/* Category-specific pill and accent colors */
+.susa-metric-pill {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 20px;
+  width: fit-content;
+  margin-bottom: 10px;
+}
+
+.susa-metric-pill-acquisition {
+  background-color: #c8e6c9;
+  color: #1b5e20;
+}
+
+.susa-metric-pill-activation {
+  background-color: #bbdefb;
+  color: #0d47a1;
+}
+
+.susa-metric-pill-engagement {
+  background-color: #e1bee7;
+  color: #4a148c;
+}
+
+.susa-metric-pill-trial {
+  background-color: #ffe0b2;
+  color: #e65100;
+}
+
+.susa-metric-pill-conversion {
+  background-color: #f8bbd0;
+  color: #880e4f;
+}
+
+.susa-metric-pill-retention {
+  background-color: #c5cae9;
+  color: #1a237e;
+}
+
+.susa-metric-pill-subscription {
+  background-color: #b2dfdb;
+  color: #004d40;
+}
+
+.susa-metric-pill-operations {
+  background-color: #d1c4e9;
+  color: #311b92;
+}
+
+.susa-metric-pill-cx {
+  background-color: #f0f4c3;
+  color: #33691e;
+}
+
+.susa-metric-pill-business-health {
+  background-color: #ffccbc;
+  color: #bf360c;
+}
+
+.susa-metric-title-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.susa-metric-accent-line {
+  width: 3px;
+  height: 24px;
+  background-color: currentColor;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.susa-metric-acquisition .susa-metric-accent-line {
+  background-color: #2e7d32;
+}
+
+.susa-metric-activation .susa-metric-accent-line {
+  background-color: #0d47a1;
+}
+
+.susa-metric-engagement .susa-metric-accent-line {
+  background-color: #4a148c;
+}
+
+.susa-metric-trial .susa-metric-accent-line {
+  background-color: #e65100;
+}
+
+.susa-metric-conversion .susa-metric-accent-line {
+  background-color: #880e4f;
+}
+
+.susa-metric-retention .susa-metric-accent-line {
+  background-color: #1a237e;
+}
+
+.susa-metric-subscription .susa-metric-accent-line {
+  background-color: #004d40;
+}
+
+.susa-metric-operations .susa-metric-accent-line {
+  background-color: #311b92;
+}
+
+.susa-metric-cx .susa-metric-accent-line {
+  background-color: #33691e;
+}
+
+.susa-metric-business-health .susa-metric-accent-line {
+  background-color: #bf360c;
+}
+
+.susa-metric-name {
+  font-size: 1.05rem;
+  color: var(--susa-text-dark);
+  margin: 0;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+}
+
+.susa-metric-measure {
+  font-size: 0.9rem;
+  color: var(--susa-text-dark);
+  line-height: 1.5;
+  margin: 0 0 10px 0;
+  font-weight: 500;
+}
+
+.susa-metric-divider {
+  height: 1px;
+  background-color: #e0e0e0;
+  margin: 10px 0;
+}
+
+.susa-metric-insight {
+  font-size: 0.85rem;
+  color: var(--susa-text-light);
+  line-height: 1.5;
+  margin: 0;
+  padding-top: 10px;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .susa-metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .susa-north-star-card {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .susa-north-star-illustration {
+    width: 120px;
+    height: 80px;
+  }
+
+  .susa-metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .susa-metric-card {
+    padding: 16px 18px;
+  }
+
+  .susa-metric-name {
+    font-size: 0.95rem;
+  }
+}
+
+/* ========================================
+   RISKS SECTION
+   ======================================== */
+
+.susa-risks {
+  background: #f5f8fb;
+  padding-top: calc(var(--spacing-4xl) * 0.5);
+  padding-bottom: calc(var(--spacing-3xl) * 0.5);
+}
+
+.susa-risks-table-wrapper {
+  background: white;
+  border: 2px solid #c5d9f1;
+  border-radius: 12px;
+  overflow: hidden;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.susa-risks-table-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.2fr;
+  background: #f0f3f8;
+  border-bottom: 2px solid #c5d9f1;
+  padding: 16px 20px;
+  gap: 20px;
+}
+
+.susa-risks-col-challenge,
+.susa-risks-col-tradeoff,
+.susa-risks-col-rationale {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0d47a1;
+  font-family: 'Playfair Display', serif;
+}
+
+/* Risk Categories */
+.susa-risks-category {
+  border-bottom: 1px solid #e8ecf2;
+}
+
+.susa-risks-category-label {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e8ecf2;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.susa-risks-category-product .susa-risks-category-label {
+  background: rgba(174, 194, 224, 0.15);
+}
+
+.susa-risks-category-operations .susa-risks-category-label {
+  background: rgba(255, 191, 143, 0.15);
+}
+
+.susa-risks-category-growth .susa-risks-category-label {
+  background: rgba(206, 186, 220, 0.15);
+}
+
+.susa-risks-category-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0d47a1;
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+}
+
+.susa-risks-category-desc {
+  font-size: 0.85rem;
+  color: #546e7a;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Risk Rows */
+.susa-risks-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.2fr;
+  gap: 20px;
+  padding: 14px 20px;
+  border-bottom: 1px solid #f0f3f8;
+  align-items: start;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.susa-risks-row:last-child {
+  border-bottom: none;
+}
+
+.susa-risks-row:hover {
+  background: #fafbfd;
+}
+
+.susa-risks-col-challenge {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.susa-risk-accent {
+  width: 3px;
+  height: 60px;
+  background-color: #0d47a1;
+  flex-shrink: 0;
+  margin-top: 2px;
+  border-radius: 2px;
+}
+
+.susa-risks-category-operations .susa-risk-accent {
+  background-color: #e65100;
+}
+
+.susa-risks-category-growth .susa-risk-accent {
+  background-color: #6a1b9a;
+}
+
+.susa-risk-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.susa-risk-name {
+  font-size: 0.95rem;
+  color: var(--susa-text-dark);
+  margin: 0;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  line-height: 1.4;
+}
+
+.susa-risk-badge {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 3px;
+  width: fit-content;
+  display: inline-block;
+}
+
+.susa-impact-critical {
+  background: rgba(220, 38, 38, 0.15);
+  color: #dc2626;
+}
+
+.susa-impact-high {
+  background: rgba(232, 121, 58, 0.15);
+  color: #e65100;
+}
+
+.susa-impact-medium {
+  background: rgba(200, 154, 96, 0.15);
+  color: #c89a60;
+}
+
+.susa-risks-col-tradeoff {
+  font-size: 0.9rem;
+  color: var(--susa-text-dark);
+  line-height: 1.6;
+}
+
+.susa-risks-col-rationale {
+  font-size: 0.9rem;
+  color: #666666;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .susa-risks-table-header,
+  .susa-risks-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .susa-risks-col-challenge,
+  .susa-risks-col-tradeoff,
+  .susa-risks-col-rationale {
+    font-size: 0.85rem;
+  }
+
+  .susa-risk-accent {
+    width: 100%;
+    height: 2px;
+  }
+}
+
+@media (max-width: 768px) {
+  .susa-risks {
+    padding-top: calc(var(--spacing-4xl) * 0.5 * 0.5);
+    padding-bottom: calc(var(--spacing-3xl) * 0.5 * 0.5);
+  }
+
+  .susa-risks-table-wrapper {
+    border-radius: 8px;
+    border-width: 1px;
+  }
+
+  .susa-risks-category-label {
+    padding: 12px 16px;
+  }
+
+  .susa-risks-row {
+    padding: 12px 16px;
+    gap: 10px;
+  }
+
+  .susa-risk-name {
+    font-size: 0.9rem;
+  }
+
+  .susa-risks-col-tradeoff,
+  .susa-risks-col-rationale {
+    font-size: 0.85rem;
+  }
+}
+
+/* ========================================
+   FINANCIAL IMPACT SECTION
+   ======================================== */
+
+.susa-financial-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-xl);
+  margin: var(--spacing-xl) 0;
+}
+
+.susa-financial-card {
+  background: white;
+  border: 1px solid var(--susa-border);
+  border-radius: 12px;
+  padding: var(--spacing-xl);
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.6s ease-out;
+  border-left: 4px solid transparent;
+}
+
+.susa-financial-card:hover {
+  border-color: var(--susa-green-light);
+  box-shadow: 0 4px 16px var(--susa-shadow);
+  transform: translateY(-4px);
+}
+
+.susa-financial-opportunity {
+  border-left-color: #0d47a1;
+}
+
+.susa-financial-model {
+  border-left-color: #2e7d32;
+}
+
+.susa-financial-card.susa-financial-warning {
+  border-left-color: var(--susa-orange);
+}
+
+.susa-financial-card h4 {
+  font-size: 1.1rem;
+  margin-bottom: var(--spacing-lg);
+  padding-bottom: var(--spacing-md);
+  border-bottom: 1px solid var(--susa-border);
+}
+
+.susa-financial-metric {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  border-bottom: 1px solid var(--susa-border);
+}
+
+.susa-financial-metric:last-of-type {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.susa-financial-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--susa-text-light);
+  font-weight: 700;
+}
+
+.susa-financial-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--susa-green-light);
+}
+
+.susa-financial-warning .susa-financial-value {
+  color: var(--susa-orange);
+}
+
+.susa-financial-desc {
+  font-size: 0.85rem;
+  color: var(--susa-text-light);
+  line-height: 1.5;
+}
+
+.susa-financial-warning-text {
+  font-size: 0.9rem;
+  color: var(--susa-text-light);
+  margin-bottom: var(--spacing-lg);
+  line-height: 1.6;
+}
+
+.susa-financial-assumption {
+  font-size: 0.9rem;
+  color: var(--susa-text-light);
+  background: rgba(232, 121, 58, 0.08);
+  padding: var(--spacing-lg);
+  border-left: 3px solid var(--susa-orange);
+  border-radius: 6px;
+  margin-top: var(--spacing-xl);
+}
+
+@media (max-width: 768px) {
+  .susa-financial-impact {
+    padding-top: calc(var(--spacing-4xl) * 0.5 * 0.5);
+    padding-bottom: calc(var(--spacing-3xl) * 0.5 * 0.5);
+  }
+}
+
+/* ========================================
+   STRATEGIC VISION SECTION
+   ======================================== */
+
+.susa-decisions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-xl);
+  margin: var(--spacing-xl) 0 var(--spacing-2xl);
+  animation: fadeInUp 0.6s ease-out 0.1s both;
+}
+
+.susa-decision-card {
+  background: white;
+  border: 2px solid var(--susa-border);
+  border-radius: 10px;
+  padding: var(--spacing-lg);
+  transition: all 0.3s ease;
+  border-left: 4px solid var(--susa-orange);
+}
+
+.susa-decision-card:hover {
+  border-color: var(--susa-green-light);
+  box-shadow: 0 4px 12px rgba(74, 157, 111, 0.15);
+  transform: translateY(-2px);
+}
+
+.susa-decision-title {
+  font-size: 1.1rem;
+  color: var(--susa-green-medium);
+  margin-bottom: var(--spacing-md);
+}
+
+.susa-decision-card p {
+  font-size: 0.9rem;
+  color: var(--susa-text-dark);
+  line-height: 1.6;
+}
+
+.susa-future-vision {
+  background: linear-gradient(to right, rgba(74, 157, 111, 0.05), rgba(200, 154, 96, 0.05));
+  border: 1px solid rgba(74, 157, 111, 0.2);
+  border-radius: 12px;
+  padding: var(--spacing-xl);
+  margin-top: var(--spacing-2xl);
+}
+
+.susa-future-title {
+  font-size: 1.3rem;
+  margin-bottom: var(--spacing-lg);
+  color: var(--susa-text-dark);
+}
+
+.susa-future-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.susa-future-item {
+  background: white;
+  padding: var(--spacing-lg);
+  border-radius: 8px;
+  border-left: 3px solid var(--susa-green-light);
+}
+
+.susa-future-item h4 {
+  font-size: 0.95rem;
+  color: var(--susa-green-medium);
+  margin-bottom: var(--spacing-sm);
+}
+
+.susa-future-item p {
+  font-size: 0.85rem;
+  color: var(--susa-text-light);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .susa-decisions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .susa-future-items {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================================
+   DELIVERABLES SECTION
+   ======================================== */
+
+.susa-deliverables-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-xl);
+  margin: var(--spacing-xl) 0 var(--spacing-2xl);
+}
+
+.susa-deliverable-card {
+  background: #f8f8f8;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1.25rem var(--spacing-xl);
+  text-align: center;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.susa-deliverable-card:hover {
+  border-color: var(--susa-green-light);
+  box-shadow: 0 8px 24px rgba(74, 157, 111, 0.15);
+  transform: translateY(-6px);
+}
+
+.susa-deliverable-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0.5rem 0;
+}
+
+.susa-deliverable-icon svg {
+  width: 48px;
+  height: 48px;
+}
+
+.susa-deliverable-card h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--susa-text-dark);
+  margin: 0;
+}
+
+.susa-deliverable-card p {
+  font-size: 0.9rem;
+  color: var(--susa-text-light);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.susa-deliverable-cta {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--susa-green-light);
+  margin-top: auto;
+}
+
+.susa-deliverable-info {
+  cursor: default;
+  background: #f8f8f8;
+}
+
+.susa-deliverable-info:hover {
+  transform: none;
+  box-shadow: 0 2px 8px var(--susa-shadow);
+  border-color: #e0e0e0;
+}
+
+.susa-deliverables-note {
+  background: rgba(232, 121, 58, 0.08);
+  border: 1px solid rgba(232, 121, 58, 0.2);
+  border-radius: 10px;
+  padding: var(--spacing-lg);
+  margin-top: var(--spacing-2xl);
+  font-size: 0.9rem;
+  color: var(--susa-text-dark);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .susa-deliverables-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================================
+   ANIMATIONS
+   ======================================== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    max-height: 0;
+    opacity: 0;
+  }
+  to {
+    max-height: 2000px;
+    opacity: 1;
+  }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+@media (max-width: 1280px) {
+  .susa-container {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --spacing-3xl: 2rem;
+    --spacing-4xl: 3rem;
+  }
+
+  .susa-section {
+    padding: var(--spacing-2xl) var(--spacing-md) var(--spacing-xl);
+  }
+
+  .susa-case-study h1 {
+    font-size: 1.5rem;
+  }
+
+  .susa-case-study h2 {
+    font-size: 1.3rem;
+  }
+
+  .susa-case-study h3 {
+    font-size: 1.1rem;
+  }
+
+  .susa-case-study p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --spacing-lg: 1rem;
+    --spacing-xl: 1.5rem;
+    --spacing-2xl: 2rem;
+  }
+
+  .susa-section {
+    padding: var(--spacing-xl) var(--spacing-md);
+  }
+
+  .susa-case-study h1 {
+    font-size: 1.3rem;
+  }
+
+  .susa-case-study h2 {
+    font-size: 1.1rem;
+  }
+
+  .susa-case-study h3 {
+    font-size: 1rem;
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY & FOCUS STATES
+   ======================================== */
+
+.susa-case-study *:focus-visible {
+  outline: 2px solid var(--susa-green-light);
+  outline-offset: 2px;
+}
+
+.susa-carousel-btn:focus-visible,
+.susa-back-link:focus-visible,
+.susa-dot:focus-visible {
+  outline: 2px solid var(--susa-green-light);
+  outline-offset: 4px;
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .susa-case-study *,
+  .susa-case-study *::before,
+  .susa-case-study *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* ========================================
+   FOOTER TEXT VISIBILITY ON SUSA PAGE
+   ======================================== */
+
+.susa-case-study .footer-headline {
+  color: #FFFFFF;
+}
+
+.susa-case-study .footer-meaningful {
+  color: #FF6B35;
+}
+
+.susa-case-study .footer-description {
+  color: #A0A0A0;
+}
+
+.susa-case-study .footer-link {
+  color: #FFFFFF;
+}
+
+.susa-case-study .footer-copyright-text {
+  color: #A0A0A0;
+}

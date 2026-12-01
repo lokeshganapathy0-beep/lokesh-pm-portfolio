@@ -1,0 +1,1984 @@
+/* ========================================
+   WOMEN SAFETY CASE STUDY - PREMIUM EDITORIAL DESIGN
+   ======================================== */
+
+:root {
+  /* Women Safety Brand Colors */
+  --ws-primary: #ff6b35;
+  --ws-primary-dark: #e55a28;
+  --ws-secondary: #2c3e50;
+  --ws-accent: #e8f4f8;
+  --ws-success: #27ae60;
+  --ws-warning: #f39c12;
+  
+  /* Text Colors */
+  --ws-text-dark: #1f2937;
+  --ws-text-light: #6b7280;
+  --ws-text-lighter: #9ca3af;
+  
+  /* Neutrals */
+  --ws-border: #e5e7eb;
+  --ws-bg-light: #f9fafb;
+  --ws-bg-lighter: #fafafa;
+  --ws-shadow: rgba(0, 0, 0, 0.08);
+  
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  
+  /* Spacing Scale */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
+  --spacing-4xl: 6rem;
+}
+
+/* ========================================
+   HEADER STYLES - WOMEN SAFETY PAGE OVERRIDE
+   ======================================== */
+
+.women-safety-nav-wrapper nav {
+  background: white !important;
+  opacity: 1;
+}
+
+.women-safety-nav-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  width: 100%;
+}
+
+.women-safety-nav-wrapper nav {
+  background-color: #ffffff !important;
+}
+
+.women-safety-nav-wrapper a {
+  color: #000000 !important;
+}
+
+.women-safety-nav-wrapper a:hover {
+  color: #ff6b35 !important;
+}
+
+/* ========================================
+   GLOBAL STYLES
+   ======================================== */
+
+.women-safety-case-study {
+  font-family: var(--font-body);
+  color: var(--ws-text-dark);
+  background: white;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+.women-safety-case-study > *:not(.women-safety-nav-wrapper) {
+  margin-top: 0;
+}
+
+.women-safety-case-study h1,
+.women-safety-case-study h2,
+.women-safety-case-study h3,
+.women-safety-case-study h4 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--ws-text-dark);
+  margin: 0;
+}
+
+.women-safety-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+/* ========================================
+   HERO SECTION - FULL-WIDTH BACKGROUND IMAGE
+   ======================================== */
+
+.women-safety-hero-fullwidth {
+  position: relative;
+  width: 100%;
+  height: 740px;
+  margin-top: 80px;
+  background-image: url('/images/case-studies/womansafety/hero-women-safety.png');
+  background-size: cover;
+  background-position: center 20%;
+  background-attachment: fixed;
+  display: flex;
+  overflow: hidden;
+}
+
+/* Gradient overlay for text contrast */
+.women-safety-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.7) 0%,
+    rgba(0, 0, 0, 0.5) 25%,
+    rgba(0, 0, 0, 0.3) 50%,
+    rgba(0, 0, 0, 0.1) 75%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Content wrapper */
+.women-safety-hero-wrapper {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: var(--spacing-3xl) var(--spacing-3xl);
+}
+
+.women-safety-hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  max-width: 650px;
+  width: 48%;
+  animation: fadeInUp 0.8s ease-out;
+  align-items: flex-start;
+  text-align: left;
+}
+
+/* Back link */
+.women-safety-hero-back {
+  display: none;
+}
+
+/* Case study label */
+.women-safety-hero-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ws-primary);
+  margin-bottom: 0;
+}
+
+/* Main heading */
+.women-safety-hero-heading {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0;
+  margin-bottom: var(--spacing-lg);
+  letter-spacing: -0.02em;
+  font-family: var(--font-heading);
+}
+
+.women-safety-hero-heading span:first-child {
+  display: block;
+  color: #F5F2EC;
+}
+
+.women-safety-hero-highlight {
+  display: block;
+  color: var(--ws-primary);
+  font-style: italic;
+  font-weight: 700;
+}
+
+/* Description */
+.women-safety-hero-description {
+  font-size: 1.1rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0;
+  max-width: 550px;
+}
+
+/* Metadata container - positioned at bottom-right */
+.women-safety-hero-metadata {
+  position: absolute;
+  bottom: var(--spacing-lg);
+  right: var(--spacing-3xl);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 107, 53, 0.15);
+  border-radius: 8px;
+  padding: var(--spacing-lg);
+  width: fit-content;
+  max-width: 500px;
+  z-index: 10;
+  flex-shrink: 0;
+}
+
+.women-safety-metadata-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.women-safety-metadata-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--ws-primary);
+}
+
+.women-safety-metadata-value {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.95);
+  line-height: 1.3;
+}
+
+.women-safety-metadata-separator {
+  display: none;
+}
+
+/* Scroll indicator */
+.women-safety-hero-scroll {
+  display: none;
+}
+
+/* ========================================
+   RESPONSIVE - FULL-WIDTH HERO
+   ======================================== */
+
+@media (max-width: 1024px) {
+  .women-safety-hero-fullwidth {
+    height: 680px;
+    background-attachment: scroll;
+    background-position: center 15%;
+  }
+
+  .women-safety-hero-wrapper {
+    padding: var(--spacing-xl);
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .women-safety-hero-content {
+    max-width: 100%;
+    gap: var(--spacing-lg);
+    width: 100%;
+  }
+
+  .women-safety-hero-heading {
+    font-size: clamp(2rem, 5vw, 3rem);
+  }
+
+  .women-safety-hero-description {
+    font-size: 1rem;
+  }
+
+  .women-safety-hero-metadata {
+    position: absolute;
+    bottom: var(--spacing-lg);
+    right: var(--spacing-xl);
+    grid-template-columns: 1fr;
+    max-width: 450px;
+  }
+
+  .women-safety-hero-overlay {
+    background: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.75) 0%,
+      rgba(0, 0, 0, 0.55) 20%,
+      rgba(0, 0, 0, 0.35) 50%,
+      rgba(0, 0, 0, 0.15) 75%,
+      rgba(0, 0, 0, 0) 100%
+    );
+  }
+}
+
+@media (max-width: 768px) {
+  .women-safety-hero-fullwidth {
+    height: 560px;
+    margin-top: 70px;
+    background-position: center 10%;
+  }
+
+  .women-safety-hero-wrapper {
+    padding: var(--spacing-lg);
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .women-safety-hero-content {
+    gap: var(--spacing-md);
+    width: 100%;
+  }
+
+  .women-safety-hero-heading {
+    font-size: clamp(1.5rem, 4vw, 2.25rem);
+    line-height: 1.2;
+    margin-bottom: var(--spacing-md);
+  }
+
+  .women-safety-hero-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .women-safety-hero-metadata {
+    position: relative;
+    bottom: auto;
+    right: auto;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+    width: 100%;
+    padding: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+  }
+
+  .women-safety-metadata-item {
+    gap: var(--spacing-xs);
+  }
+
+  .women-safety-metadata-value {
+    font-size: 0.85rem;
+  }
+
+  .women-safety-hero-overlay {
+    background: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.8) 0%,
+      rgba(0, 0, 0, 0.6) 20%,
+      rgba(0, 0, 0, 0.4) 50%,
+      rgba(0, 0, 0, 0.2) 75%,
+      rgba(0, 0, 0, 0) 100%
+    );
+  }
+}
+
+@media (max-width: 480px) {
+  .women-safety-hero-fullwidth {
+    height: 500px;
+    background-position: center 5%;
+  }
+
+  .women-safety-hero-wrapper {
+    padding: var(--spacing-lg) var(--spacing-md);
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .women-safety-hero-label {
+    font-size: 0.65rem;
+  }
+
+  .women-safety-hero-heading {
+    font-size: clamp(1.25rem, 4vw, 1.75rem);
+    line-height: 1.2;
+    margin-bottom: var(--spacing-md);
+  }
+
+  .women-safety-hero-description {
+    font-size: 0.85rem;
+  }
+
+  .women-safety-hero-metadata {
+    position: relative;
+    bottom: auto;
+    right: auto;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm);
+    margin-top: var(--spacing-lg);
+    width: 100%;
+  }
+
+  .women-safety-metadata-label {
+    font-size: 0.6rem;
+  }
+
+  .women-safety-metadata-value {
+    font-size: 0.75rem;
+  }
+
+  .women-safety-hero-overlay {
+    background: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.85) 0%,
+      rgba(0, 0, 0, 0.65) 15%,
+      rgba(0, 0, 0, 0.45) 40%,
+      rgba(0, 0, 0, 0.25) 70%,
+      rgba(0, 0, 0, 0.05) 100%
+    );
+  }
+}
+
+/* ========================================
+   ANIMATIONS
+   ======================================== */
+
+@keyframes scroll-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========================================
+   SECTION STYLES
+   ======================================== */
+
+.women-safety-section {
+  padding: var(--spacing-2xl) var(--spacing-lg) var(--spacing-2xl);
+  background: white;
+}
+
+.women-safety-section:nth-child(even) {
+  background: var(--ws-bg-light);
+}
+
+.women-safety-ecosystem {
+  padding-bottom: var(--spacing-lg);
+}
+
+.women-safety-section-title {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: var(--spacing-2xl);
+  color: var(--ws-text-dark);
+  text-align: left;
+}
+
+.women-safety-section-intro {
+  font-size: 1.05rem;
+  color: var(--ws-text-light);
+  line-height: 1.8;
+  margin-bottom: var(--spacing-2xl);
+  max-width: 800px;
+}
+
+/* ========================================
+   PROJECT OVERVIEW
+   ======================================== */
+
+.women-safety-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-lg);
+  margin-top: 32px;
+}
+
+.women-safety-overview-card {
+  background: white;
+  border: 1px solid #e8e8e8;
+  border-radius: 20px;
+  padding: var(--spacing-xl);
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+}
+
+.women-safety-overview-card:hover {
+  border-color: var(--ws-primary);
+  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.1);
+  transform: translateY(-4px);
+}
+
+.women-safety-overview-icon-container {
+  width: 56px;
+  height: 56px;
+  background: #fff4ed;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.women-safety-overview-icon {
+  width: 32px;
+  height: 32px;
+  color: var(--ws-primary);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.women-safety-overview-heading {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-md);
+  color: #1a1a2e;
+  font-family: var(--font-heading);
+}
+
+.women-safety-overview-card p {
+  font-size: 0.95rem;
+  color: var(--ws-text-light);
+  line-height: 1.7;
+  margin: 0 0 var(--spacing-md) 0;
+}
+
+.women-safety-overview-card p:last-child {
+  margin-bottom: 0;
+}
+
+.women-safety-impact-text {
+  font-size: 0.9rem !important;
+}
+
+/* Responsive adjustments for overview grid */
+@media (max-width: 1024px) {
+  .women-safety-overview-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .women-safety-personas-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .women-safety-hypotheses-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .women-safety-journey-stages {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .women-safety-overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .women-safety-personas-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .women-safety-hypotheses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .women-safety-journey-stages {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================================
+   USER ECOSYSTEM - PERSONAS
+   ======================================== */
+
+.women-safety-personas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.women-safety-persona-card {
+  background: white;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  padding: var(--spacing-xl);
+  transition: all 0.3s ease;
+  border-left: 6px solid var(--ws-primary);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+}
+
+.women-safety-persona-card:hover {
+  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.1);
+  transform: translateY(-4px);
+}
+
+.women-safety-persona-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-lg);
+  color: var(--ws-text-dark);
+  font-family: var(--font-heading);
+  line-height: 1.2;
+}
+
+.women-safety-persona-item {
+  margin-bottom: var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+}
+
+.women-safety-persona-item:first-of-type {
+  margin-top: var(--spacing-md);
+}
+
+.women-safety-persona-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ws-primary);
+  margin-bottom: 0.5rem;
+}
+
+.women-safety-persona-item p {
+  font-size: 0.95rem;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ========================================
+   HYPOTHESES
+   ======================================== */
+
+.women-safety-hypotheses {
+  padding-bottom: var(--spacing-lg);
+}
+
+.women-safety-hypotheses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.women-safety-hypothesis-card {
+  background: white;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  padding: var(--spacing-xl);
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+}
+
+.women-safety-hypothesis-card:hover {
+  border-color: var(--ws-primary);
+  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.1);
+  transform: translateY(-4px);
+}
+
+.women-safety-hypothesis-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-lg);
+  color: var(--ws-text-dark);
+  line-height: 1.4;
+  font-family: var(--font-heading);
+}
+
+.women-safety-hypothesis-validation {
+  margin-top: var(--spacing-md);
+}
+
+.women-safety-validation-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ws-primary);
+  margin-bottom: 0.75rem;
+}
+
+.women-safety-validation-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.women-safety-validation-list li {
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+  padding-left: 1.5rem;
+  position: relative;
+  line-height: 1.6;
+}
+
+.women-safety-validation-list li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--ws-primary);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.women-safety-validation-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* ========================================
+   JOURNEY MAP SECTION
+   ======================================== */
+
+.women-safety-image-container {
+  margin: var(--spacing-2xl) 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.women-safety-diagram-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.women-safety-journey-stages {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-2xl);
+}
+
+.women-safety-stage {
+  background: white;
+  border: 1px solid #e8e8e8;
+  border-left: 4px solid var(--ws-primary);
+  border-radius: 16px;
+  padding: var(--spacing-xl);
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.women-safety-stage:hover {
+  border-color: var(--ws-primary);
+  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.1);
+  transform: translateY(-4px);
+}
+
+.women-safety-stage-icon-container {
+  width: 48px;
+  height: 48px;
+  background: #fff0e6;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.women-safety-stage-icon {
+  width: 24px;
+  height: 24px;
+  color: #ff5a1f;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.women-safety-stage-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-md);
+  color: var(--ws-text-dark);
+  font-family: var(--font-heading);
+  line-height: 1.3;
+}
+
+.women-safety-stage h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-md);
+  color: var(--ws-text-dark);
+}
+
+.women-safety-stage p {
+  font-size: 0.9rem;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ========================================
+   DISCOVERY FRAMEWORK - GROUPED JOURNEY TABLE
+   ======================================== */
+
+.women-safety-discovery-table-wrapper {
+  overflow-x: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.women-safety-discovery-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.women-safety-discovery-table thead {
+  background: var(--ws-primary);
+  color: white;
+}
+
+.women-safety-discovery-table th {
+  padding: 1rem;
+  text-align: left;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--ws-primary);
+}
+
+.women-safety-discovery-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e8e8e8;
+  font-size: 0.9rem;
+  color: #3a3a3a;
+  line-height: 1.5;
+  vertical-align: top;
+}
+
+.women-safety-discovery-row {
+  transition: background-color 0.2s ease;
+}
+
+.women-safety-row-before {
+  background-color: rgba(255, 165, 0, 0.08);
+}
+
+.women-safety-row-during {
+  background-color: rgba(100, 180, 220, 0.08);
+}
+
+.women-safety-row-after {
+  background-color: rgba(100, 200, 100, 0.08);
+}
+
+.women-safety-discovery-table tbody tr:hover {
+  background-color: rgba(255, 107, 53, 0.04);
+}
+
+.women-safety-phase-cell {
+  font-weight: 600;
+  color: #1a1a2e;
+  min-width: 120px;
+}
+
+.women-safety-outcome {
+  color: #22a856;
+  font-weight: 600;
+}
+
+.women-safety-discovery-note {
+  background: rgba(255, 107, 53, 0.05);
+  border: 1px solid rgba(255, 107, 53, 0.2);
+  border-radius: 8px;
+  padding: var(--spacing-lg);
+  margin-top: var(--spacing-2xl);
+}
+
+.women-safety-discovery-note p {
+  font-size: 0.9rem;
+  color: var(--ws-text-light);
+  margin: 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .women-safety-discovery-table th,
+  .women-safety-discovery-table td {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .women-safety-discovery-table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .women-safety-discovery-table {
+    min-width: 1000px;
+  }
+
+  .women-safety-discovery-table th,
+  .women-safety-discovery-table td {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* ========================================
+   SOLUTION STRATEGY
+   ======================================== */
+
+.women-safety-capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.women-safety-capability-card {
+  background: white;
+  border: 1px solid var(--ws-border);
+  border-radius: 12px;
+  padding: var(--spacing-xl);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.women-safety-capability-card:hover {
+  border-color: var(--ws-primary);
+  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.1);
+  transform: translateY(-4px);
+}
+
+.women-safety-capability-number {
+  display: inline-block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ff5a1f;
+  margin-bottom: var(--spacing-md);
+  font-family: var(--font-heading);
+}
+
+.women-safety-capability-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-md);
+  color: var(--ws-text-dark);
+}
+
+.women-safety-capability-card p {
+  font-size: 0.9rem;
+  color: var(--ws-text-light);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.women-safety-solution-highlight {
+  background: rgba(255, 107, 53, 0.08);
+  border: 1px solid rgba(255, 107, 53, 0.2);
+  border-radius: 12px;
+  padding: var(--spacing-xl);
+  margin-top: var(--spacing-2xl);
+}
+
+.women-safety-solution-highlight h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-md);
+  color: var(--ws-primary);
+}
+
+.women-safety-solution-highlight p {
+  font-size: 0.95rem;
+  color: var(--ws-text-light);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ========================================
+   RISKS AND TRADE-OFFS - TABLE
+   ======================================== */
+
+.women-safety-risks-table-wrapper {
+  overflow-x: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.women-safety-risks-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.women-safety-risks-table thead {
+  background: rgba(255, 165, 0, 0.15);
+}
+
+.women-safety-risks-table th {
+  padding: 1.25rem 1rem;
+  text-align: left;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #1a1a2e;
+  border-bottom: 1px solid rgba(255, 165, 0, 0.3);
+}
+
+.women-safety-risks-table td {
+  padding: 1.25rem 1rem;
+  border-bottom: 1px solid #e8e8e8;
+  font-size: 0.9rem;
+  color: #3a3a3a;
+  line-height: 1.6;
+  vertical-align: top;
+}
+
+.women-safety-risks-row-even {
+  background: white;
+}
+
+.women-safety-risks-row-odd {
+  background: rgba(255, 165, 0, 0.05);
+}
+
+.women-safety-risks-table tbody tr:hover {
+  background: rgba(255, 107, 53, 0.04);
+}
+
+.women-safety-risks-no {
+  min-width: 60px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.women-safety-risks-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 165, 0, 0.2);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ff5a1f;
+  font-family: var(--font-heading);
+}
+
+.women-safety-risks-title {
+  font-weight: 700;
+  color: #1a1a2e;
+  min-width: 150px;
+}
+
+@media (max-width: 1024px) {
+  .women-safety-risks-table th,
+  .women-safety-risks-table td {
+    padding: 1rem 0.75rem;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .women-safety-risks-table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .women-safety-risks-table {
+    min-width: 900px;
+  }
+
+  .women-safety-risks-table th,
+  .women-safety-risks-table td {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* ========================================
+   SUCCESS MEASUREMENT
+   ======================================== */
+
+.women-safety-north-star {
+  margin-bottom: var(--spacing-2xl);
+}
+
+.women-safety-north-star-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ws-primary);
+  margin-bottom: 1rem;
+}
+
+.women-safety-north-star-card {
+  background: linear-gradient(135deg, rgba(255, 107, 53, 0.1) 0%, rgba(255, 107, 53, 0.05) 100%);
+  border: 2px solid var(--ws-primary);
+  border-radius: 12px;
+  padding: var(--spacing-xl);
+  text-align: center;
+  margin-top: 16px;
+}
+
+.women-safety-north-star-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--ws-primary);
+  margin: 0 0 var(--spacing-md) 0;
+}
+
+.women-safety-north-star-definition {
+  font-size: 0.95rem;
+  color: var(--ws-text-light);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.women-safety-supporting-metrics {
+  margin-bottom: var(--spacing-2xl);
+}
+
+.women-safety-metrics-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--ws-text-dark);
+}
+
+.women-safety-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: 16px;
+}
+
+.women-safety-metric-item {
+  background: white;
+  border: 1px solid var(--ws-border);
+  border-radius: 8px;
+  padding: var(--spacing-lg);
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: flex-start;
+}
+
+.women-safety-metric-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  background: rgba(255, 107, 53, 0.1);
+  border-radius: 50%;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ws-primary);
+  flex-shrink: 0;
+}
+
+.women-safety-metric-item p {
+  font-size: 0.9rem;
+  color: var(--ws-text-light);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.women-safety-metrics-note {
+  background: rgba(255, 107, 53, 0.05);
+  border: 1px solid rgba(255, 107, 53, 0.2);
+  border-radius: 8px;
+  padding: var(--spacing-lg);
+  margin-top: var(--spacing-2xl);
+}
+
+.women-safety-metrics-note p {
+  font-size: 0.9rem;
+  color: var(--ws-text-light);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ========================================
+   ROADMAP - FUTURE STATE
+   ======================================== */
+
+.women-safety-roadmap {
+  padding: 1.5rem var(--spacing-lg) 1.5rem;
+}
+
+.women-safety-roadmap-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.women-safety-roadmap-card {
+  background: #faf8f3;
+  border: 2px solid var(--ws-primary);
+  border-radius: 20px;
+  padding: var(--spacing-xl);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.women-safety-roadmap-card:hover {
+  background: var(--ws-primary);
+  border-color: var(--ws-primary);
+  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.2);
+}
+
+.women-safety-roadmap-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--ws-text-dark);
+  margin: 0 0 var(--spacing-sm) 0;
+  font-family: var(--font-heading);
+  transition: color 0.3s ease;
+}
+
+.women-safety-roadmap-card:hover .women-safety-roadmap-title {
+  color: white;
+}
+
+.women-safety-roadmap-timeframe {
+  font-size: 0.95rem;
+  color: var(--ws-text-light);
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.women-safety-roadmap-card:hover .women-safety-roadmap-timeframe {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.women-safety-roadmap-divider {
+  width: 40px;
+  height: 2px;
+  background: var(--ws-primary);
+  margin: var(--spacing-md) 0;
+  transition: background 0.3s ease;
+}
+
+.women-safety-roadmap-card:hover .women-safety-roadmap-divider {
+  background: white;
+}
+
+.women-safety-roadmap-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.women-safety-roadmap-items li {
+  font-size: 0.95rem;
+  color: var(--ws-text-dark);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  transition: color 0.3s ease;
+}
+
+.women-safety-roadmap-card:hover .women-safety-roadmap-items li {
+  color: white;
+}
+
+.women-safety-roadmap-checkmark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background: var(--ws-primary);
+  border-radius: 50%;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+.women-safety-roadmap-card:hover .women-safety-roadmap-checkmark {
+  background: white;
+  color: var(--ws-primary);
+}
+
+@media (max-width: 1024px) {
+  .women-safety-roadmap-timeline {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-lg);
+  }
+
+  .women-safety-roadmap-title {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .women-safety-roadmap-timeline {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================================
+   USER FLOW AND WIREFRAMES
+   ======================================== */
+
+.women-safety-user-flow {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0;
+  margin: var(--spacing-2xl) 0;
+  padding: var(--spacing-xl);
+  background: white;
+  border-radius: 12px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  min-height: 150px;
+}
+
+.women-safety-flow-item {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  flex-shrink: 0;
+}
+
+.women-safety-flow-step {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ws-text-dark);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  flex-shrink: 0;
+  min-width: 110px;
+  text-align: center;
+  line-height: 1.3;
+  word-wrap: break-word;
+  white-space: normal;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.women-safety-flow-step-highlighted {
+  background: rgba(255, 107, 53, 0.15);
+  border: 2px solid var(--ws-primary);
+  color: var(--ws-primary);
+  font-weight: 700;
+}
+
+.women-safety-flow-arrow {
+  color: var(--ws-primary);
+  font-size: 1.5rem;
+  font-weight: bold;
+  flex-shrink: 0;
+  margin: 0 0.5rem;
+  text-align: center;
+  min-width: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.women-safety-wireframes-legend {
+  margin: var(--spacing-2xl) 0;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+
+.women-safety-key-screens-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 var(--spacing-md) 0;
+  color: var(--ws-text-dark);
+  font-family: var(--font-heading);
+  text-align: center;
+}
+
+.women-safety-key-screens-title::after {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background: var(--ws-primary);
+  border-radius: 50%;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+.women-safety-key-screens-description {
+  font-size: 1rem;
+  color: var(--ws-text-light);
+  line-height: 1.6;
+  margin: 0 0 var(--spacing-2xl) 0;
+  text-align: center;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.women-safety-key-screens-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--spacing-xl);
+  margin-top: var(--spacing-2xl);
+}
+
+.women-safety-key-screen-card {
+  background: white;
+  border: 1px solid #e8e8e8;
+  border-radius: 16px;
+  padding: var(--spacing-lg);
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 180px;
+}
+
+.women-safety-key-screen-card:hover {
+  border-color: var(--ws-primary);
+  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.1);
+  transform: translateY(-4px);
+}
+
+.women-safety-key-screen-icon-container {
+  width: 56px;
+  height: 56px;
+  background: #fff4ed;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.women-safety-key-screen-icon-container svg {
+  width: 32px;
+  height: 32px;
+  color: var(--ws-primary);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.women-safety-key-screen-number {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ws-text-dark);
+  margin: 0 0 var(--spacing-sm) 0;
+  font-family: var(--font-heading);
+}
+
+.women-safety-key-screen-name {
+  font-size: 0.9rem;
+  color: var(--ws-text-dark);
+  line-height: 1.4;
+  margin: 0;
+  font-weight: 600;
+}
+
+.women-safety-wireframes-grid {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .women-safety-key-screens-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-lg);
+  }
+
+  .women-safety-key-screen-card {
+    min-height: 160px;
+    padding: var(--spacing-md);
+  }
+
+  .women-safety-key-screen-icon-container {
+    width: 48px;
+    height: 48px;
+    margin-bottom: var(--spacing-md);
+  }
+
+  .women-safety-key-screen-icon-container svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .women-safety-key-screen-name {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .women-safety-key-screens-title {
+    font-size: 1.5rem;
+  }
+
+  .women-safety-key-screens-description {
+    font-size: 0.95rem;
+  }
+
+  .women-safety-key-screens-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+
+  .women-safety-key-screen-card {
+    min-height: 150px;
+    padding: var(--spacing-md);
+  }
+
+  .women-safety-key-screen-icon-container {
+    width: 44px;
+    height: 44px;
+    margin-bottom: var(--spacing-md);
+  }
+
+  .women-safety-key-screen-icon-container svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .women-safety-key-screen-number {
+    font-size: 0.85rem;
+  }
+
+  .women-safety-key-screen-name {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .women-safety-user-flow {
+    padding: var(--spacing-lg);
+    overflow-x: auto;
+  }
+
+  .women-safety-flow-step {
+    min-width: 100px;
+    padding: 0.75rem;
+    font-size: 0.8rem;
+  }
+
+  .women-safety-flow-arrow {
+    margin: 0 0.4rem;
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .women-safety-user-flow {
+    padding: var(--spacing-md);
+    min-width: 100%;
+    overflow-x: auto;
+  }
+
+  .women-safety-flow-step {
+    min-width: 90px;
+    padding: 0.75rem 0.5rem;
+    font-size: 0.75rem;
+    line-height: 1.2;
+  }
+
+  .women-safety-flow-arrow {
+    margin: 0 0.3rem;
+    font-size: 1.2rem;
+  }
+}
+
+/* ========================================
+   FUTURE VISION
+   ======================================== */
+
+.women-safety-future-vision-intro {
+  margin-bottom: var(--spacing-2xl);
+}
+
+.women-safety-future-capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.women-safety-future-capability-card {
+  background: rgba(255, 240, 230, 0.6);
+  border: 1px solid rgba(255, 165, 0, 0.3);
+  border-radius: 12px;
+  padding: 1.75rem;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.women-safety-future-capability-card:hover {
+  border-color: rgba(255, 165, 0, 0.5);
+  box-shadow: 0 4px 16px rgba(255, 107, 53, 0.08);
+}
+
+.women-safety-future-capability-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: var(--ws-text-dark);
+  font-family: var(--font-heading);
+}
+
+.women-safety-future-capability-divider {
+  width: 40px;
+  height: 3px;
+  background: #ff5a1f;
+  margin-bottom: 1rem;
+  border-radius: 2px;
+}
+
+.women-safety-future-capability-card p {
+  font-size: 0.95rem;
+  color: var(--ws-text-light);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.women-safety-future-vision-note {
+  background: rgba(255, 240, 230, 0.6);
+  border: 1px solid rgba(255, 165, 0, 0.3);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-top: var(--spacing-2xl);
+}
+
+.women-safety-future-vision-note p {
+  font-size: 0.95rem;
+  color: var(--ws-text-light);
+  margin: 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .women-safety-future-capabilities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .women-safety-future-capabilities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .women-safety-future-capability-card {
+    padding: 1.5rem;
+  }
+
+  .women-safety-future-capability-title {
+    font-size: 1rem;
+  }
+}
+
+/* ========================================
+   CONCLUSION
+   ======================================== */
+
+.women-safety-conclusion-content {
+  max-width: 100%;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.women-safety-conclusion-content p {
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: var(--spacing-xl);
+  color: var(--ws-text-light);
+}
+
+.women-safety-conclusion-content strong {
+  color: var(--ws-text-dark);
+}
+
+.women-safety-conclusion-takeaway {
+  background: linear-gradient(135deg, rgba(255, 107, 53, 0.1) 0%, rgba(255, 107, 53, 0.05) 100%);
+  border: 2px solid var(--ws-primary);
+  border-radius: 12px;
+  padding: var(--spacing-xl);
+  margin-top: var(--spacing-2xl);
+}
+
+.women-safety-conclusion-takeaway p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--ws-text-dark);
+  margin: 0;
+}
+
+.women-safety-conclusion-takeaway strong {
+  color: var(--ws-primary);
+}
+
+/* ========================================
+   DELIVERABLES SECTION
+   ======================================== */
+
+.women-safety-deliverables {
+  margin-top: var(--spacing-3xl);
+}
+
+.women-safety-deliverables-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-xl);
+  color: var(--ws-text-dark);
+  font-family: var(--font-heading);
+}
+
+.women-safety-deliverables-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-xl);
+  margin: var(--spacing-xl) 0 var(--spacing-2xl);
+}
+
+.women-safety-deliverable-card {
+  background: white;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  padding: 1.5rem var(--spacing-xl);
+  text-align: center;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.women-safety-deliverable-card:hover {
+  border-color: var(--ws-primary);
+  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.1);
+  transform: translateY(-4px);
+}
+
+.women-safety-deliverable-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0.5rem 0;
+}
+
+.women-safety-deliverable-icon svg {
+  width: 48px;
+  height: 48px;
+}
+
+.women-safety-deliverable-card h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--ws-text-dark);
+  margin: 0;
+  font-family: var(--font-heading);
+}
+
+.women-safety-deliverable-card p {
+  font-size: 0.95rem;
+  color: var(--ws-text-light);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.women-safety-deliverable-cta {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ws-primary);
+  margin-top: auto;
+}
+
+/* ========================================
+   FOOTER TEXT VISIBILITY
+   ======================================== */
+
+.women-safety-case-study .footer-headline {
+  color: #FFFFFF;
+}
+
+.women-safety-case-study .footer-meaningful {
+  color: #FF6B35;
+}
+
+.women-safety-case-study .footer-description {
+  color: #A0A0A0;
+}
+
+.women-safety-case-study .footer-link {
+  color: #FFFFFF;
+}
+
+.women-safety-case-study .footer-copyright-text {
+  color: #A0A0A0;
+}
+
+/* ========================================
+   ANIMATIONS
+   ======================================== */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    max-height: 0;
+    opacity: 0;
+  }
+  to {
+    max-height: 1000px;
+    opacity: 1;
+  }
+}
+
+@keyframes scroll-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+@media (max-width: 768px) {
+  .women-safety-hero {
+    padding: var(--spacing-3xl) var(--spacing-lg);
+    min-height: auto;
+    margin-top: 70px;
+  }
+
+  .women-safety-hero-title {
+    font-size: 2rem;
+  }
+
+  .women-safety-hero-description {
+    font-size: 1rem;
+  }
+
+  .women-safety-section {
+    padding: var(--spacing-2xl) var(--spacing-lg) var(--spacing-xl);
+  }
+
+  .women-safety-overview-grid,
+  .women-safety-personas-grid,
+  .women-safety-hypotheses-grid,
+  .women-safety-discovery-grid,
+  .women-safety-capabilities-grid,
+  .women-safety-risks-grid,
+  .women-safety-metrics-grid,
+  .women-safety-roadmap-timeline,
+  .women-safety-future-capabilities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .women-safety-journey-stages {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .women-safety-user-flow {
+    flex-direction: column;
+    gap: var(--spacing-lg);
+  }
+
+  .women-safety-flow-step,
+  .women-safety-flow-step-branch {
+    width: 100%;
+    white-space: normal;
+  }
+
+  .women-safety-flow-arrow {
+    transform: rotate(90deg);
+  }
+
+  .women-safety-wireframes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .women-safety-hero-title {
+    font-size: 1.5rem;
+  }
+
+  .women-safety-section-title {
+    font-size: 1.3rem;
+  }
+
+  .women-safety-journey-stages {
+    grid-template-columns: 1fr;
+  }
+
+  .women-safety-wireframes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .women-safety-overview-heading,
+  .women-safety-discovery-title,
+  .women-safety-risk-title {
+    font-size: 0.95rem;
+  }
+}
+
+/* ========================================
+   REDUCED MOTION
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .women-safety-case-study *,
+  .women-safety-case-study *::before,
+  .women-safety-case-study *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
