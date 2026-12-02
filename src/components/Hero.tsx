@@ -11,7 +11,7 @@ export const Hero: React.FC = () => {
 
   const handleViewResume = (e: React.MouseEvent) => {
     e.preventDefault();
-    window.open('/images/assets/Resume.pdf', '_blank');
+    window.open('/images/assets/Lokesh resume.pdf', '_blank');
   };
 
   return (

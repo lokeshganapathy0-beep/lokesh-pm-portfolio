@@ -33,7 +33,7 @@ export const SusaHeader: React.FC = () => {
         <nav className="susa-header-nav">
           <a href="#work" className="susa-header-link">Work</a>
           <a href="#about" className="susa-header-link">About</a>
-          <a href="/images/assets/Resume.pdf" download className="susa-header-link">Resume</a>
+          <a href="/images/assets/Lokesh resume.pdf" download className="susa-header-link">Resume</a>
         </nav>
 
         {/* Contact Button */}
@@ -48,7 +48,7 @@ export const SusaHeader: React.FC = () => {
         <div className="susa-header-mobile-menu">
           <a href="#work" className="susa-header-mobile-link" onClick={closeMenu}>Work</a>
           <a href="#about" className="susa-header-mobile-link" onClick={closeMenu}>About</a>
-          <a href="/images/assets/Resume.pdf" download className="susa-header-mobile-link" onClick={closeMenu}>Resume</a>
+          <a href="/images/assets/Lokesh resume.pdf" download className="susa-header-mobile-link" onClick={closeMenu}>Resume</a>
         </div>
       )}
     </header>
