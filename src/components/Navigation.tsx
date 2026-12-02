@@ -19,7 +19,7 @@ export const Navigation: React.FC = () => {
 
   const handleResumeClick = (e: React.MouseEvent) => {
     e.preventDefault();
-    window.open('/images/assets/Lokesh resume.pdf', '_blank');
+    window.open('/images/assets/Lokesh Ganapathi.pdf', '_blank');
   };
 
   const handleContactClick = (e: React.MouseEvent) => {
